@@ -1,0 +1,21 @@
+{
+  "name": "@peck/console",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "peck": "./src/index.ts"
+  },
+  "scripts": {
+    "peck": "bun --env-file=../../.env --env-file=../../.env.local src/index.ts"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.9.0",
+    "@peck/cluster": "workspace:*",
+    "@peck/content": "workspace:*",
+    "@peck/database": "workspace:*",
+    "@peck/plugins": "workspace:*",
+    "@peck/redis": "workspace:*",
+    "uql-orm": "0.104.1"
+  }
+}

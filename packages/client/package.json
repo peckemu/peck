@@ -1,0 +1,13 @@
+{
+  "name": "@peck/client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "loader.swf, Peck's loader for the game client, compiled in Docker",
+  "exports": {
+    "./loader.swf": "./build/loader.swf"
+  },
+  "scripts": {
+    "build": "bun scripts/build/index.ts"
+  }
+}
